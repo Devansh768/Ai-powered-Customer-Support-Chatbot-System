@@ -1,0 +1,244 @@
+[
+  {
+    "id": "faq-greeting",
+    "intent": "greeting",
+    "title": "Welcome & General Assistance",
+    "question": "Hello, how can you help me?",
+    "answer": "Hello! I'm your 24/7 AI Customer Support Assistant. I can help you track orders, process returns and refunds, answer shipping and billing questions, troubleshoot technical issues, manage your account, or escalate complex cases to a human specialist.",
+    "tags": ["hi", "hello", "help", "support", "assistant"],
+    "examples": [
+      "Hi there",
+      "Hello",
+      "Hey, I need help",
+      "Good morning",
+      "Can you assist me?",
+      "What can you do?",
+      "Who are you?",
+      "I have a question"
+    ]
+  },
+  {
+    "id": "faq-order-tracking",
+    "intent": "order_tracking",
+    "title": "Track Your Order",
+    "question": "Where is my order and how can I track it?",
+    "answer": "You can track your order anytime using your Order ID (for example, ORD-1001). Just share your Order ID here in the chat, and I will pull up your live shipping status, carrier details, and estimated delivery date right away. Tracking links are also sent to your email as soon as your package leaves our warehouse.",
+    "tags": ["track", "order", "status", "delivery", "where", "package"],
+    "examples": [
+      "Where is my order?",
+      "Track my package",
+      "What is the status of order ORD-1001?",
+      "Check my order status",
+      "Has my item shipped yet?",
+      "When will my package arrive?",
+      "I need tracking information",
+      "Can you find my order ORD-1002?"
+    ]
+  },
+  {
+    "id": "faq-shipping",
+    "intent": "shipping_delivery",
+    "title": "Shipping Options & Delivery Times",
+    "question": "What are your shipping rates and delivery timelines?",
+    "answer": "We offer three shipping speeds:\n- **Standard Shipping (3–5 business days):** Free on orders over $50 (otherwise $5.99).\n- **Express Shipping (1–2 business days):** $12.99 (free for Gold & Platinum members).\n- **Overnight Shipping (next business day):** $24.99 for orders placed before 2:00 PM.\nOrders placed on weekends or holidays ship the next business day.",
+    "tags": ["shipping", "delivery", "speed", "cost", "express", "free"],
+    "examples": [
+      "How long does shipping take?",
+      "Do you offer free shipping?",
+      "How much is express delivery?",
+      "Can I get overnight shipping?",
+      "When do weekend orders ship?",
+      "Do you ship internationally?",
+      "Delivery options and fees",
+      "Standard shipping timeframe"
+    ]
+  },
+  {
+    "id": "faq-returns",
+    "intent": "returns_refunds",
+    "title": "Return & Refund Policy",
+    "question": "How do I return an item or request a refund?",
+    "answer": "We offer a **30-day hassle-free return policy** from the date of delivery. Items must be unused and in original packaging. Once we receive your return, refunds are processed to your original payment method within **3–5 business days**. Gold & Platinum members receive free prepaid return labels and extended 45-day returns. Share your Order ID if you'd like me to start a return or check eligibility.",
+    "tags": ["return", "refund", "money back", "exchange", "policy", "cancel"],
+    "examples": [
+      "I want to return my order",
+      "How do I get a refund?",
+      "What is your return policy?",
+      "Can I exchange this product?",
+      "How long do refunds take?",
+      "I received the wrong item",
+      "Send my package back",
+      "Give me my money back"
+    ]
+  },
+  {
+    "id": "faq-cancel-order",
+    "intent": "order_cancellation",
+    "title": "Cancel or Modify an Order",
+    "question": "Can I cancel or change my order after placing it?",
+    "answer": "Orders can be cancelled or modified within **2 hours** of placement—or any time before they enter the `Shipped` state. If your order has already shipped, you can refuse delivery or start a free return once it arrives. Share your Order ID and I'll check whether cancellation is still available.",
+    "tags": ["cancel", "modify", "change address", "edit order"],
+    "examples": [
+      "Cancel my order",
+      "Can I change my shipping address?",
+      "I ordered the wrong size, please cancel",
+      "Stop my shipment",
+      "Modify my recent purchase",
+      "How do I cancel ORD-1003?",
+      "I want to edit my order"
+    ]
+  },
+  {
+    "id": "faq-billing",
+    "intent": "payment_billing",
+    "title": "Payments, Invoices & Billing Issues",
+    "question": "What payment methods do you accept and how do I fix billing issues?",
+    "answer": "We accept Visa, Mastercard, American Express, PayPal, Apple Pay, Google Pay, and UPI. If a payment fails, verify your card billing address and available balance, or try another payment method. You can download PDF invoices from **Account → Orders → Download Invoice**. For duplicate charges, share the Order ID and we will prioritize verification.",
+    "tags": ["payment", "billing", "card", "invoice", "charge", "declined"],
+    "examples": [
+      "My credit card was declined",
+      "I was charged twice",
+      "Where can I download my invoice?",
+      "What payment methods do you accept?",
+      "Billing issue on my account",
+      "Do you accept PayPal or Apple Pay?",
+      "Payment failed during checkout",
+      "Need a receipt for my purchase"
+    ]
+  },
+  {
+    "id": "faq-account",
+    "intent": "account_access",
+    "title": "Account Login, Password Reset & Security",
+    "question": "How do I reset my password or unlock my account?",
+    "answer": "To reset your password, click **Forgot Password** on the sign-in page and enter your registered email address—a secure reset link arrives within 2 minutes. Check your Spam/Junk folder if you don't see it. For security, accounts temporarily lock for 15 minutes after 5 failed login attempts. We also recommend enabling Two-Factor Authentication (2FA) under **Account Settings → Security**.",
+    "tags": ["password", "login", "account", "locked", "reset", "2fa", "email"],
+    "examples": [
+      "I forgot my password",
+      "Cannot log into my account",
+      "My account is locked",
+      "How do I reset my login credentials?",
+      "Didn't receive the password reset email",
+      "How do I enable two-factor authentication?",
+      "Change my account email address",
+      "Login keeps failing"
+    ]
+  },
+  {
+    "id": "faq-technical",
+    "intent": "technical_support",
+    "title": "Technical Troubleshooting",
+    "question": "The website or product isn't working properly. What should I do?",
+    "answer": "Please try these quick troubleshooting steps first:\n1. **Refresh & clear cache:** Hard-refresh the page (`Ctrl+Shift+R`) or test in an incognito window.\n2. **Restart device/app:** For hardware or mobile app issues, power cycle the device and install the latest app update.\n3. **Check connectivity:** Ensure Wi-Fi/Bluetooth is enabled and paired properly.\nIf the issue persists, share the exact error message or product model and I can open a priority technical ticket for you.",
+    "tags": ["broken", "bug", "error", "crash", "app", "website", "not working"],
+    "examples": [
+      "The app keeps crashing",
+      "My device won't turn on",
+      "I'm getting an error message at checkout",
+      "Website is not loading",
+      "Bluetooth headphones won't pair",
+      "Technical problem with my product",
+      "The product is defective or broken",
+      "Something isn't working properly"
+    ]
+  },
+  {
+    "id": "faq-warranty",
+    "intent": "warranty_repairs",
+    "title": "Warranty Coverage & Repairs",
+    "question": "What does the product warranty cover?",
+    "answer": "All electronics include a **1-year standard manufacturer warranty** covering defects in materials and workmanship (extended to **2 years** for Platinum members). Accidental damage and normal wear are excluded unless you purchased Care+. To file a warranty claim, share your Order ID and a brief description of the defect.",
+    "tags": ["warranty", "repair", "replacement", "defect", "guarantee"],
+    "examples": [
+      "Is my product covered under warranty?",
+      "How do I file a warranty claim?",
+      "My laptop stopped working after 3 months",
+      "Do you repair damaged devices?",
+      "How long is the warranty period?",
+      "Can I get a replacement unit under warranty?"
+    ]
+  },
+  {
+    "id": "faq-discounts",
+    "intent": "promotions_discounts",
+    "title": "Promo Codes, Discounts & Loyalty Rewards",
+    "question": "How do I apply a promo code or earn loyalty points?",
+    "answer": "Enter your promo code in the **Discount Code** box at checkout before submitting payment. Only one promo code can be used per order, though loyalty points can always be stacked! Members earn **1 point per $1 spent** (2x for Gold, 3x for Platinum). New customers can use code **WELCOME10** for 10% off their first order.",
+    "tags": ["promo", "coupon", "discount", "code", "loyalty", "points", "sale"],
+    "examples": [
+      "Do you have any discount codes?",
+      "My promo code isn't working",
+      "How do loyalty rewards work?",
+      "First time customer coupon",
+      "Can I stack two coupons?",
+      "How many points do I have?",
+      "Any current sales or offers?"
+    ]
+  },
+  {
+    "id": "faq-subscription",
+    "intent": "subscription_plans",
+    "title": "Memberships & Subscriptions",
+    "question": "How do I upgrade, pause, or cancel my membership?",
+    "answer": "You can manage your membership anytime under **Account → Membership**:\n- **Standard (Free):** Standard support and 1x reward points.\n- **Gold ($9.99/mo):** Free express shipping, free 45-day returns, 2x points.\n- **Platinum ($19.99/mo):** Priority 24/7 support, 2-year warranty, 3x points.\nYou can pause or cancel at any time with zero cancellation fees—benefits stay active until the end of your billing cycle.",
+    "tags": ["subscription", "membership", "plan", "gold", "platinum", "cancel plan"],
+    "examples": [
+      "How do I cancel my subscription?",
+      "Upgrade to Gold membership",
+      "What benefits does Platinum include?",
+      "Pause my monthly plan",
+      "Is there a fee to cancel membership?",
+      "Difference between Gold and Platinum"
+    ]
+  },
+  {
+    "id": "faq-escalation",
+    "intent": "human_agent",
+    "title": "Speak With a Human Agent",
+    "question": "Can I talk to a real human support agent?",
+    "answer": "Of course! I can escalate your conversation to a human support specialist right away. Our AI resolves most issues instantly 24/7, and live specialists respond to escalated tickets promptly (average under 15 minutes for priority cases). Click **Create Support Ticket** below and I'll attach your full conversation summary so you never have to repeat yourself.",
+    "tags": ["human", "agent", "person", "manager", "escalate", "representative", "complaint"],
+    "examples": [
+      "I want to speak to a human",
+      "Connect me with a live agent",
+      "Transfer me to a manager",
+      "Can I talk to a real person?",
+      "Escalate my issue please",
+      "Customer service representative",
+      "This isn't helping, get me support staff"
+    ]
+  },
+  {
+    "id": "faq-hours",
+    "intent": "business_hours",
+    "title": "Support Hours & Contact Info",
+    "question": "When is customer support available?",
+    "answer": "Our **AI Customer Support Assistant is available 24/7, 365 days a year** with instant responses! Human specialists are online **Monday–Friday, 8:00 AM–8:00 PM**, and **Saturday–Sunday, 10:00 AM–6:00 PM**. You can also reach us via email at `support@novashop.example` anytime.",
+    "tags": ["hours", "open", "contact", "email", "phone", "24/7"],
+    "examples": [
+      "What are your customer support hours?",
+      "Are you open on weekends?",
+      "How can I contact you?",
+      "What is your support email?",
+      "Is support available 24/7?",
+      "When can I reach someone?"
+    ]
+  },
+  {
+    "id": "faq-thanks",
+    "intent": "gratitude_goodbye",
+    "title": "Thank You & Closing",
+    "question": "Thanks for your help!",
+    "answer": "You're very welcome! I'm glad I could help. If anything else comes up, I'm here 24/7. Please feel free to rate your experience below—it helps us serve you even better. Have a wonderful day!",
+    "tags": ["thanks", "thank you", "bye", "goodbye", "awesome", "great"],
+    "examples": [
+      "Thank you so much",
+      "Thanks, that solved it",
+      "Appreciate the fast help",
+      "Great service, goodbye",
+      "Bye",
+      "That's all I needed",
+      "Awesome, thanks!"
+    ]
+  }
+]
